@@ -14,14 +14,14 @@ GET
 - activated: Estado de activación
 - withMovement: Filtro de Gift Card con movimientos
 - giftcardId: Filtro por identificador de la Gift Card
-- page: Pagina de los resultados (por defecto 0)
+- offset: Offset de los resultados (por defecto 0)
 - limit: Limite de resultados por petición (por defecto 25, máximo 200)
 
 ###Body
 No posee
 
 ###Ejemplo envío
-http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toDate=2017-02-01&activated=1&withMovement=1&giftcardId=8&page=1&limit=10
+http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toDate=2017-02-01&activated=1&withMovement=1&giftcardId=8&offset=1&limit=10
 
 ###Ejemplo respuesta
 ```json
