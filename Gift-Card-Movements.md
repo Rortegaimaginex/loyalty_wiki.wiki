@@ -10,14 +10,14 @@ GET
 
 ###Params
 - serialNumber: Numero de serie de la Gift Card
-- page: Página de los resultados (por defecto 0)
+- offset: Offset de los resultados (por defecto 0)
 - limit: Límite de resultados por petición (por defecto 25, máximo 200)
 
 ###Body
 No posee
 
 ###Ejemplo envío
-http://loyalty.bsale.com/v1/report/giftcard/movements/rrrr11rrrr222.json?page=0&limit=10
+http://loyalty.bsale.com/v1/report/giftcard/movements/rrrr11rrrr222.json?offset=0&limit=10
 
 ###Ejemplo respuesta
 ```json
