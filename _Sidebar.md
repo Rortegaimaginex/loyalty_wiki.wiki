@@ -4,6 +4,7 @@
     * [[Create Gift Card]]
     * [[Edit Gift Card]]
     * [[Obtain Gift Card]]
+    * [[Search Gift Card]]
     * [[Delete Gift Card]]
     * [[Register gift Card]]
  * [[Uso]]
