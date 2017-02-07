@@ -27,6 +27,10 @@ http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toD
 ```json
 {
   "code": "200",
+  "href": "http://loyalty.bsale.com/v1/report/giftcard/details.json",
+  "count": 24,
+  "limit": 100,
+  "offset": 1,
   "data": {
     "giftcards": [
       {
@@ -39,7 +43,8 @@ http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toD
         "updatedAt": "2017-01-27 20:50:34 UTC",
         "activated": 1
       }
-   ]
+   ],
+  "previous": "http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toDate=2017-02-01&activated=1&withMovement=1&giftcardId=8&offset=99&limit=100"
  }
 }
 ```
