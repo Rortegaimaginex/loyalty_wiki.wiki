@@ -2,13 +2,13 @@ Endpoint de reporte que retorna el detalle de Gift Cards en forma individual seg
 ###URL 
 /v1/report/giftcard/details.json
 
-###Method
+### Method
 GET
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - fromDate: Filtro de fecha desde
 - toDate: Filtro de fecha hasta
 - activated: Estado de activación
@@ -16,14 +16,15 @@ GET
 - giftcardId: Filtro por identificador de la Gift Card
 - offset: Offset de los resultados (por defecto 0)
 - limit: Limite de resultados por petición (por defecto 25, máximo 200)
+- name: Filtro por nombre de tipo de giftcard
 
-###Body
+### Body
 No posee
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/report/giftcard/details.json?fromDate=2016-12-01&toDate=2017-02-01&activated=1&withMovement=1&giftcardId=8&offset=1&limit=10
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
