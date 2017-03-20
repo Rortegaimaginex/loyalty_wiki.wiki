@@ -12,6 +12,9 @@ GET
 - fromDate: Filtro de fecha desde
 - toDate: Filtro de fecha hasta
 - giftcardId: Filtro por identificador de la Gift Card
+- activated: Estado de activación
+- withMovement: Filtro de Gift Card con movimientos
+- name: Filtro por nombre de tipo de giftcard
 
 ### Body
 No posee
