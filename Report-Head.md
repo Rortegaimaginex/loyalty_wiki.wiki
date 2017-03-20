@@ -1,25 +1,25 @@
 Endpoint que retorna el encabezado del reporte de Gift Cards, un resumen de disponibles, vendidas, y con movimientos.
-###URL 
+### URL 
 /v1/report/giftcard.json
 
-###Method
+### Method
 GET
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - fromDate: Filtro de fecha desde
 - toDate: Filtro de fecha hasta
 - giftcardId: Filtro por identificador de la Gift Card
 
-###Body
+### Body
 No posee
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/report/giftcard.json?fromDate=2016-12-01&toDate=2017-02-01&giftcardId=7
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
