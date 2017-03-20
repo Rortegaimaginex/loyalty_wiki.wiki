@@ -1,24 +1,24 @@
 Endpoint que permite la edición del nombre de un tipo de Gift Card, los montos iniciales no se pueden modificar, para ello habría que crear un nuevo tipo.
-###URL
+### URL
 /v1/admin/giftcard/:id/:name.json 
 
-###Method
+### Method
 PUT
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - :id Identificador de la Gift Card
 - :name nombre de la Gift Card
 
-###Body
+### Body
 No posee
 
-###Ejemplo envio
+### Ejemplo envio
 http://loyalty.bsale.com/v1/admin/giftcard/24/Ejemplo.json
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
