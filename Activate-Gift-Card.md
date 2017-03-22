@@ -1,28 +1,28 @@
 Endpoint que permite la activación de una Gift Card, habilitando el saldo correspondiente para su utilización.
-###URL 
+### URL 
 /v1/giftcard/activation.json
 
-###Mehtod
+### Mehtod
 POST
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 No posee
 
-###Body
+### Body
 ```json
 {"giftcard":[{"serialNumber": "snrr131213"}]}
 ```
 serialNumber: Numero de serie de la Gift Card
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/giftcard/activation.json
 ```json
 {"giftcard":[{"serialNumber": "snrr131213"}]}
 ```
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "201",
