@@ -18,13 +18,14 @@ POST
 - amount: monto a usar
 - callback: url de consulta de uso (opcional, [más detalles](https://github.com/gmontero/bsale_loyalty_api/wiki/Callback))
 - description: descripción de la transacción 
-###Ejemplo envío
+
+### Ejemplo envío
 http://loyalty.bsale.com/v1/giftcard/snrr131213.json
 ```json
 {"amount": 1000, "callback": "http://some/url"}
 ```
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
