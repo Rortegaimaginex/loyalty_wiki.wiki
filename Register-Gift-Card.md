@@ -1,30 +1,30 @@
 Endpoint de registro para una nueva Gift Card, en este proceso se enlaza un tipo de Gift Card a un numero de serie, para que así quede disponible para la venta (activación).
-###URL 
+### URL 
 /v1/admin/giftcard/reception.json
 
-###Method
+### Method
 POST
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 No posee
 
-###Body
+### Body
 ```json
 {"giftcard":[{"id": "24","serialNumber": "snrr131213"}]}
 ```
 - id: identificador de la Gift Card
 - serialNumber: Numero de serie de la Gift Card
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/admin/giftcard/reception.json
 ```json
 {"giftcard":[{"id": "24","serialNumber": "snrr131213"}]}
 ```
 
-#Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "201",
