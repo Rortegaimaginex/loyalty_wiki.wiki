@@ -1,23 +1,23 @@
 Endpoint para eliminar un tipo de Gift Card.
-###URL 
+### URL 
 /v1/admin/giftcard/:id.json 
 
-###Method
+### Method
 DELETE
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - :id Identificador de la Gift Card
 
-###Body
+### Body
 No posee
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/admin/giftcard/24.json
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
