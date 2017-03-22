@@ -1,30 +1,31 @@
 Endpoint para registrar una restauración de saldo, asociada a un uso especifico.
-###URL 
+### URL 
 /v1/giftcard/:serial_number.json
 
-###Mehtod
+### Mehtod
 DELETE
  
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params:
+### Params:
 - :serialNumber Numero de serie de la Gift Card
 
-###Body
+### Body
 ```json
-{"amount": 1000, "relatedId":256}
+{"amount": 1000, "relatedId":256, "description":"devolución"}
 ```
 - amount: monto a restaurar
 - relatedId: id de movimiento de uso (register use) que se restaura
+- description: descripción de la transacción 
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/giftcard/snrr131213.json
 
 ```json
 {"amount": 1000, "relatedId":317}
 ```
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
