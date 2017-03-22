@@ -1,25 +1,25 @@
 Endpoint que busca un tipo de Gift Card.
-###URL
+### URL
 /v1/admin/giftcard.json
  
-###Method
+### Method
 GET
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - name: Nombre del tipo de Gift Card
 - offset: Offset de los resultados (por defecto 0)
 - limit: Límite de resultados por petición (por defecto 25, máximo 200)
 
-###Body:
+### Body:
 No posee
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/admin/giftcard.json?name=Prueba&limit=100&offset=1
 
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
 	"code": "200",
