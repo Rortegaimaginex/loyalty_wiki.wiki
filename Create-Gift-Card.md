@@ -5,13 +5,13 @@ Endpoint que permite la creación de los distintos tipos de Gift Cards, definien
 ### Method 
 POST
 
-###Headers 
+### Headers 
 - access_token: Token de autentificación de la petición 
 
-###Params 
+### Params 
 No posee
 
-###Body 
+### Body 
 ```json 
 { "name" : "name", "amount": 0 } 
 ```
@@ -19,12 +19,12 @@ No posee
 name: Nombre de la Gift Card
 amount: monto de la Gift Card
 
-###Ejemplo envío
+### Ejemplo envío
 http://loyalty.bsale.com/v1/admin/giftcard.json
 ```json
 { "name" : "prueba completa", "amount": 25000 }
 ```
-###Ejemplo respuesta
+### Ejemplo respuesta
 ```json
 {
   "code": "200",
