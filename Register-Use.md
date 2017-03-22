@@ -1,23 +1,23 @@
 Endpoint para registrar el uso de saldo de una Gift Card, se puede utilizar el parámetro callback para realizar una validación del uso final.
-###URL 
+### URL 
 /v1/giftcard/:serial_number.json
 
-###Method
+### Method
 POST
 
-###Headers
+### Headers
 - access_token: Token de autentificación de la petición 
 
-###Params
+### Params
 - :serialNumber Numero de serie de la Gift Card
 
-###Body
+### Body
 ```json
-{"amount": 1000, "callback": "http://some/url"}
+{"amount": 1000, "callback": "http://some/url", "description":"Venta 4532"}
 ```
 - amount: monto a usar
 - callback: url de consulta de uso (opcional, [más detalles](https://github.com/gmontero/bsale_loyalty_api/wiki/Callback))
-
+- description: descripción de la transacción 
 ###Ejemplo envío
 http://loyalty.bsale.com/v1/giftcard/snrr131213.json
 ```json
