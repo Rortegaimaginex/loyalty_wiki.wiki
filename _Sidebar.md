@@ -2,6 +2,7 @@
 * [[Gift Cards]]
  * [[Administración]]
     * [[Create Gift Card]]
+      * [[JSON|Create-Gift-Card#ejemplo-respuesta]]
     * [[Edit Gift Card]]
     * [[Obtain Gift Card]]
     * [[Search Gift Card]]
